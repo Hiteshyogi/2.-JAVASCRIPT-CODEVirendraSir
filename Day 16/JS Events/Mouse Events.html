@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Document</title>
+</head>
+<body>
+   <h1 id="heading">WsCube Tech - Jaipur</h1>
+   <button onclick="demo()">Onclick</button>
+   <button ondblclick="demo()">ondblclick</button> 
+   <button onmousedown="demo()">onmousedown</button> 
+   <button onmouseup="demo()">onmouseup</button>
+   <button onmousemove="demo()">onmousemove:hover</button>
+   <button onmouseover="demo()">onmouseover</button>
+   <button onmouseout="demo()">onmouseout</button>
+   <button onmouseenter="demo()">onmouseenter</button>
+   <button onmouseleave="demo()">onmouseleave</button>
+   <button oncontextmenu="demo()">oncontextmenu</button>
+
+
+    <!-- <button onclick="demo(event)" style="margin: 30px;">Event</button>   Additional-information in Event  -->
+
+   
+   
+
+  <script>
+    var heading = document.getElementById("heading");     //Event in Mouse Control = onclick,ondblclick
+    // console.log(heading.innerText)
+    // console.log(heading.id)
+    // console.log(heading.tagName)
+    // console.log(heading.innerHTML)
+
+  //  function demo(event){
+    function demo(){
+    console.log(event)
+    heading.style.background="green";
+    heading.style.color="yellow"
+   }
+
+
+  </script>
+
+
+
+
+
+</body>
+
+</html>

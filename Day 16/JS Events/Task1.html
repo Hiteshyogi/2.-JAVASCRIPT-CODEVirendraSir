@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Document</title>
+  <style>
+    #box{
+          width:300px;
+          height: 200px;
+          border: 2px solid red;
+        }
+        button{
+          padding: 10px;
+        }
+  </style>
+</head>
+<body>
+  <div id="box"></div>
+  <button onclick="demo(event)">onclick</button> 
+  <button oncontextmenu="demo(event)">oncontextmenu</button>
+
+ <script>
+  var box = document.getElementById("box");
+  function demo(event){
+        
+      //  if (event.type == "contextmenu"){
+      //   event.preventDefault()
+      //  }
+
+    console.log(event.type)
+    box.style.backgroundColor = "Hotpink"
+  }
+ </script>
+
+</body>
+</html>

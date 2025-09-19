@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Document</title>
+</head>
+<body>
+
+    <input onkeyup="getValue(event)" type="text" id="inp">
+    <h1 id="heading"></h1>
+
+    <script>
+      var inp = document.getElementById("inp")
+      var heading = document.getElementById("heading")
+      var sum;
+
+      console.log(sum)
+      function getValue(event){
+        
+
+        if (event.key == "Enter"){
+          sum += `<li>${inp.value}</li>`
+          heading.innerHTML = sum
+          inp.value = ""
+        }
+
+      }
+    </script>
+
+  
+</body>
+</html>

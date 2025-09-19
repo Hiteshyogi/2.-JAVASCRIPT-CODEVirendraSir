@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Task innerHTML</title>
+ <style>
+  .box{
+    width: 200px;
+    height: 300px;
+    border: 2px solid red;
+  }
+  body{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+
+  }
+ </style>
+
+</head>
+<body>
+  <div class="box">
+  <img src="https://picsum.photos/200/300" alt="">
+  </div>
+  <button onclick="swap()" >></button>
+  <div class="box">
+  
+  </div>
+
+</body>
+
+  <script>
+    var box = document.getElementsByClassName("box");
+    function swap(){
+      box[1].innerHTML = box[0].innerHTML
+      box[0].innerHTML=""
+    }
+  </script>  
+
+</html>

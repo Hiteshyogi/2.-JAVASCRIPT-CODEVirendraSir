@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <title>Document</title>
+ <style>
+  #demo{
+    background-color: red;
+  }
+ </style>
+</head>
+<body>
+  <h1 id="demo">Hitesh</h1>
+  <button onclick="changeName()">Click ME</button>
+
+
+  <script>
+    var demo = document.getElementById("demo")
+    // console.log(demo.innerHTML)
+
+   function changeName(){
+    demo.innerText = "Hemraj"
+    demo.style.backgroundColor = "green"                            // DOM are change will be HTML AND CSS TAG
+    demo.style.color = "white"
+
+   }
+   
+
+  </script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Todo-List</title>
+<style>
+ *{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+ 
+ }
+ .container{
+  width: 1200px;
+  height: 600px;
+  margin: 20px auto;
+  background-color: rgb(90, 240, 20);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+ }
+ .todo-box{
+  width: 1000px;
+  min-height:500px ;
+  background-color: rgb(241, 72, 10);
+  border-radius: 10px;
+ }
+ #inp{
+  width: 90%;
+  height: 40px;
+  margin-left: 45px;
+  font-size: 20px;
+  border-radius: 10px;
+  border: 0;
+  outline: 0;
+  margin-top: 8px;
+ }
+ #todo-list{
+  list-style: none;
+  margin-top: 20px;
+ }
+ #todo-list li{
+  width: 90%;
+  background-color: rgb(0, 189, 247);
+  color: black;
+  padding-bottom: 15px;
+  margin-top: 10px;
+  margin-left: 45px;
+  font-size: 20px ;
+  border-radius: 10px;
+  border: 0;
+  outline: 0;
+  position: relative;
+ }
+ #todo-list i{
+  position: absolute;
+  right: 10px;
+  top: 8px;
+ }
+ .done{
+  text-decoration: line-through;
+  background-color: gold !important;
+ }
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"/>
+</head>
+<body>
+  <div class="container">
+    <div class="todo-box">
+      <input type="text" id="inp" placeholder="Write a spacing-word here...">
+        <ul id="todo-list">
+          <!-- <li>Home
+            <i class="fa-solid fa-trash"></i>
+          </li> -->
+          
+        </ul>
+    </div>
+
+  </div>
+  <script>
+   var inp = document.querySelector("#inp")
+   var todolist = document.querySelector("#todo-list")
+
+   inp.addEventListener(
+    "keyup",
+    function(e){
+        if(e.key == "Enter"){
+         
+        
+               if(this.value == ""){
+                   alert("Empty input")
+                  } else{
+                     addItem(this.value)
+                       this.value = ""
+                  }
+
+          
+
+        }
+    }
+   )
+
+   function addItem(value){
+   var listItem = document.createElement("li")
+          listItem.innerHTML = `${value} <i class="fa-solid fa-trash"></i>`
+          todolist.appendChild(listItem)
+          listItem.querySelector("i").addEventListener(
+            "click",
+            function(){
+              listItem.remove()
+            }
+          )
+
+          listItem.addEventListener(
+            "click",
+            function (){
+              this.classList.toggle("done")
+            }
+          )
+     } 
+
+  </script>
+</body>
+</html>
+
+
+

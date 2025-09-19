@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Document</title>
+  <style>
+    .box{
+      width: 300px;
+      height: 200px;
+      border: 2px solid red;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .myclass{
+      background-color: rgb(185, 45, 92);
+      font-size: 32px;
+      color: azure;
+    }
+  </style>
+</head>
+<body>
+     
+  
+<div class="box">
+      WsCube Tech -Jaipur
+</div>
+
+<!-- <button onclick="styleChange()">Add</button>
+<button onclick="removeStyle()">Remove</button> -->
+
+<button onclick="styleChange()">Toggle</button>
+
+<script>
+ var box = document.querySelector(".box")
+//  console.log(box){
+
+
+function styleChange(){
+   box.classList.toggle("myclass")
+ }
+
+
+
+
+// function styleChange(){
+//   box.classList.add("myclass")
+// }
+
+
+// function removeStyle(){
+//   box.classList.remove("myclass")
+// }
+
+
+
+
+
+// function styleChange(){
+//   box.style.background = "red"
+//   box.style.fontSize = "30px"
+//   box.style.color = "white"
+// }
+
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Document</title>
+</head>
+<body>
+  <button id="btn">click</button>
+  <h1></h1>
+  <script>
+    var btn = document.querySelector("#btn")
+    var heading = document.querySelector("h1")
+
+    btn.addEventListener(                         //addEventListener("event",function-action-perform)
+      "click",                            
+      function (){  //Callback function
+        console.log("Hello Hitesh Yogi")
+      }
+    )
+
+
+
+    // function demo(){
+    //   heading.innerText = "Hello"
+    // }
+
+  </script>
+</body>
+</html>
